@@ -1,0 +1,13 @@
+<mat-card class="face-snap-card">
+  <mat-card-header>
+    <mat-card-title>{{ faceSnap.title }}</mat-card-title>
+  </mat-card-header>
+  <img mat-card-image [src]="faceSnap.imageUrl" alt="{{ faceSnap.title }}">
+  <mat-card-content>
+    <p>{{ faceSnap.description }}</p>
+  </mat-card-content>
+  <mat-card-footer class="meta">
+    <p class="snaps">Snaps: {{ faceSnap.snaps }}</p>
+    <p class="date">Date: {{ faceSnap.createdDate | date }}</p>
+  </mat-card-footer>
+</mat-card>
